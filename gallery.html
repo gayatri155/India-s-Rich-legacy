@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery - India's Rich Legacy</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Basic Slider Styling */
+        .slider {
+            position: relative;
+            width: 100%;
+            max-width: 1200px;
+            margin: auto;
+            overflow: hidden;
+        }
+
+        .slides {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .slide {
+            min-width: 100%;
+            box-sizing: border-box;
+        }
+
+        .slide img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Previous and Next buttons */
+        .prev, .next {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            padding: 15px;
+            cursor: pointer;
+            font-size: 18px;
+            z-index: 1;
+        }
+
+        .prev {
+            left: 0;
+        }
+
+        .next {
+            right: 0;
+        }
+
+        /* Dots Navigation */
+        .dots-container {
+            text-align: center;
+            padding: 10px;
+        }
+
+        .dot {
+            display: inline-block;
+            height: 15px;
+            width: 15px;
+            margin: 0 5px;
+            background-color: #bbb;
+            border-radius: 50%;
+            transition: background-color 0.3s ease;
+            cursor: pointer;
+        }
+
+        .dot.active {
+            background-color: #717171;
+        }
+        h1 {
+    font-size: 2em;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+    text-align: center;
+    background-color: #282c34;
+    color: #fff;
+    padding: 20px 0;
+}
+
+        h4 {
+    font-size: 1.2em;
+    margin-top: 10px;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #282c34;
+    color: #fff;
+    
+}
+
+    </style>
+   
+
+
+<h1>Historical Wonders Of India</h1>
+</head>
+<body>
+
+
+    <section class="slider">
+        <div class="slides">
+            <div class="slide">
+               <center><h2>Mahalaxmi Temple</h2></center>
+               <center><img src="image1.jpg" alt="Image 1" style="width: 70%; height: 30%;"></center>
+            </div>
+            <div class="slide">
+                <center><h2>Shree Mahalaxmi</h2></center>
+                <center><img src="image2.jpg" alt="Image " style="width: 70%; height: 30%;"></center>
+             </div>
+             <div class="slide">
+                <center><h2>Mahalaxmi Temple</h2></center>
+                <center><img src="image3.jpg" alt="Image " style="width: 70%; height: 30%;"></center>
+             </div>
+             <div class="slide">
+                <center><h2>Rankala Lake</h2></center>
+                <center><img src="image4.jpg" alt="Image " style="width: 70%; height: 20%;"></center>
+             </div>
+             <div class="slide">
+                <center><h2>Kopeshwar Temple</h2></center>
+                <center><img src="image6.jpg" alt="Image " style="width: 70%; height: 30%;"></center>
+             </div>
+             <div class="slide">
+                <center><h2>Taj Mahal</h2></center>
+                <center><img src="image7.jpg" alt="Image " style="width: 70%; height: 30%;"></center>
+             </div>
+             <div class="slide">
+                <center><h2>Qutub Minar</h2></center>
+                <center><img src="image8.jpg" alt="Image " style="width: 70%; height: 30%;"></center>
+             </div>
+             <div class="slide">
+                <center><h2>Hawa-Mahal</h2></center>
+                <center><img src="image9.jpg" alt="Image " style="width: 70%; height: 30%;"></center>
+             </div>
+             <div class="slide">
+                <center><h2>Sun Temple</h2></center>
+                <center><img src="image10.jpg" alt="Image " style="width: 70%; height: 30%;"></center>
+             </div>
+             <div class="slide">
+                <center><h2>Red Fort</h2></center>
+                <center><img src="image11.jpg" alt="Image " style="width: 70%; height: 30%;"></center>
+             </div>
+             <div class="slide">
+                <center><h2>India Gate</h2></center>
+                <center><img src="image12.jpg" alt="Image " style="width: 70%; height: 30%;"></center>
+             </div>
+             <div class="slide">
+                <center><h2>Khajuraho Temple</h2></center>
+                <center><img src="image13.jpg" alt="Image " style="width: 70%; height: 30%;"></center>
+             </div>
+             <div class="slide">
+                <center><h2>Charminar</h2></center>
+                <center><img src="image14.jpg" alt="Image " style="width: 70%; height: 30%;"></center>
+             </div>
+             <div class="slide">
+                <center><h2>Jallianwala Bagh</h2></center>
+                <center><img src="image15.jpg" alt="Image " style="width: 70%; height: 30%;"></center>
+             </div>
+             <div class="slide">
+                <center><h2>Mehrangarh Fort</h2></center>
+                <center><img src="image16.jpg" alt="Image " style="width: 70%; height: 30%;"></center>
+             </div>
+             <div class="slide">
+                <center><h2>Victoria Memorial</h2></center>
+                <center><img src="image17.jpg" alt="Image " style="width: 70%; height: 30%;"></center>
+             </div>
+             <div class="slide">
+                <center><h2>Shree Ramling Temple</h2></center>
+                <center><img src="image18.jpg" alt="Image " style="width: 70%; height: 30%;"></center>
+             </div>
+             <div class="slide">
+                <center><h2>Hampi Tourism</h2></center>
+                <center><img src="image19.jpg" alt="Image " style="width: 70%; height: 30%;"></center>
+             </div>
+             <div class="slide">
+                <center><h2>Taj Mahal</h2></center>
+                <center><img src="image20.jpg" alt="Image " style="width: 70%; height: 30%;"></center>
+             </div>
+             <div class="slide">
+                <center><h2>India Gate</h2></center>
+                <center><img src="image21.jpg" alt="Image " style="width: 70%; height: 30%;"></center>
+             </div>
+
+
+        </div>
+    </section>
+    
+       
+        <button class="prev">&#10094;</button>
+        <button class="next">&#10095;</button>
+    
+
+
+   
+
+    
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+       
+        const totalSlides = slides.length;
+
+        // Show the current slide
+        function showSlide(index) {
+            if (index >= totalSlides) {
+                currentSlide = 0;
+            } else if (index < 0) {
+                currentSlide = totalSlides - 1;
+            } else {
+                currentSlide = index;
+            }
+            document.querySelector('.slides').style.transform = `translateX(-${currentSlide * 100}%)`;
+
+            // Update dots
+            dots.forEach((dot, i) => {
+                dot.classList.remove('active');
+                if (i === currentSlide) {
+                    dot.classList.add('active');
+                }
+            });
+        }
+
+        // Next and previous buttons
+        document.querySelector('.next').addEventListener('click', () => showSlide(currentSlide + 1));
+        document.querySelector('.prev').addEventListener('click', () => showSlide(currentSlide - 1));
+
+        // Dot navigation
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', () => showSlide(index));
+        });
+
+        // Auto slide every 3 seconds
+        setInterval(() => showSlide(currentSlide + 1), 3000);
+
+        // Initialize the slider
+        showSlide(currentSlide);
+    </script>
+
+</body>
+</html>

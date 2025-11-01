@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - India's Rich Legacy</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Contact Us Page Styles */
+        .contact-section {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+
+        .contact-section h1 {
+            color: #333;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+        }
+
+        .contact-info div {
+            width: 48%;
+        }
+
+        .contact-info h2 {
+            color: #444;
+        }
+
+        .contact-info p {
+            font-size: 1.1em;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .contact-form {
+            background-color: #b9b3b4;
+            padding: 20px;
+            width:50%;
+            height: 50%;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+           
+        }
+
+        .contact-form label {
+            font-size: 1.1em;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .contact-form input, .contact-form textarea {
+            width: 90%;
+            height: 90%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 1em;
+        }
+
+        .contact-form button {
+            background-color: #333;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            font-size: 1.1em;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .contact-form button:hover {
+            background-color: pink;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    
+
+
+    <!-- Contact Us Content Section -->
+    <div class="contact-section">
+        <h1>Contact Us</h1>
+        <p>If you have any questions, suggestions, or would like more information about India's Rich Legacy, feel free to reach out to us! We'd love to hear from you.</p>
+        
+        <!-- Contact Information -->
+        <div class="contact-info">
+            <div>
+                <h2>Our Office</h2>
+                <p>India's Rich Legacy<br>
+                Kolhapur, India</p>
+            </div>
+
+            <div>
+                <h2>Contact Details</h2>
+                <p>Contact Us : Gayatri Sadashiv Patil, Divya Dhananjay Dalavi</p>
+                <p>Email : <a href="mailto:info@indiasrichlegacy.com">divudalavi@gmail.com, gayupatil1130@gmail.com</a></p>
+                <p>Phone : +91 9764406109,&nbsp;+91 8446518587</p>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <h2>Send Us a Message</h2>
+        <div class="contact-form">
+            <form action="submit_form.php" method="POST">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" required></form></br>
+
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email" required></br>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message" rows="3" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2025 India's Rich Legacy. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
